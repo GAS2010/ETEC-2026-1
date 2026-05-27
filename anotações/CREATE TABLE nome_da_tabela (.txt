@@ -1,0 +1,56 @@
+CREATE TABLE nome_da_tabela (
+    nome_coluna_1 TIPO_DE_DADO CONSTRAINT,
+    nome_coluna_2 TIPO_DE_DADO,
+    nome_coluna_3 TIPO_DE_DADO CONSTRAINT
+);
+
+
+CREATE TABLE departamento (
+id_depto SERIAL PRIMARY KEY,
+nome VARCHAR (100) NOT NULL,
+localizacao VARCHAR (50)
+
+);
+CREATE TABLE funcionario(
+id_func SERIAL PRIMARY KEY,
+nome TEXT NOT NULL,
+cargo VARCHAR (50),
+salario DECIMAL,
+data_contratacao DATE
+);
+
+
+CREATE TABLE usuario (
+id_user SERIAL PRIMARY KEY,
+email SERIAL UNIQUE NOT NULL,
+nome VARCHAR(100) NOT NULL,
+data DATE
+);
+
+
+
+CREATE TABLE produto (
+id_produto SERIAL PRIMARY KEY,
+nome VARCHAR (100) NOT NULL,
+valor_venda DECIMAL,
+disponivel BOOLEAN
+);
+
+CREATE TABLE cliente (
+id_cliente SERIAL PRIMARY KEY,
+nome VARCHAR (100)
+);
+CREATE TABLE produtos (
+id_produtos SERIAL PRIMARY KEY,
+nome VARCHAR (100),
+id_categoria REFERENCES categoria(id_categoria)
+);
+CREATE TABLE categoria (
+id_categoria SERIAL PRIMARY KEY,
+nome_c VARCHAR (100)
+);
+CREATE TABLE pedido (
+id_pedido SERIAL PRIMARY KEY,
+data DATE,
+id_cliente REFERENCES cliente(id_cliente)
+);

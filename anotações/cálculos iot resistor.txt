@@ -1,0 +1,2 @@
+cálculos iot resistor
+Resistencia = tensão da fonte(voltagem) - tensão do LED(voltagem do LED) / corrente da LED(normalmente 0,02)

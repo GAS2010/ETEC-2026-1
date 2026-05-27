@@ -1,0 +1,25 @@
+SELECT 'O servidor está vivo!' as status, now() as hora_servidor;
+DECIMAL
+SERIAL
+Textos:
+VARCHAR(n)
+TEXT
+datas:
+DATE
+TIMESTAMP
+logico:
+BOOLEAN verdadeiro ou falso
+
+CONSTRAINS:
+NULL, 0, "" São coisas diferentes
+IS NULL e vazio ou o computador n sabe
+NOT NULL impede de ficar vazio
+UNIQUE garante que n exista dois valores
+DEFAULT valor define um valor padão
+CHECK cria uma regra de validação customizada (ele checa slk)
+
+aula 16
+CREATE DATABASE nome da tabela (
+nome coluna1 TIPO_DADO CONSTRAINS,
+);
+

@@ -1,0 +1,15 @@
+void acender_led(int led_acender)
+{
+	digitalWrite(led_1,LOW);
+	digitalWrite(led_2,LOW);
+  	digitalWrite(led_3,LOW);
+  	digitalWrite(led_4,LOW);
+  	digitalWrite(led_acender,HIGH);
+}
+void apagar_led()
+{
+	digitalWrite(led_1,LOW);
+	digitalWrite(led_2,LOW);
+  	digitalWrite(led_3,LOW);
+  	digitalWrite(led_4,LOW);
+}

@@ -1,0 +1,5 @@
+CREATE TABLE paciente (
+  id_paciente SERIAL PRIMERY KEY,
+  nome VARCHAR (100),
+  data_nascimento DATE
+);
